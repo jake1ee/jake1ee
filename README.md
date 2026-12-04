@@ -1,98 +1,97 @@
 <div align="center">
-<img src="https://rishavanand.github.io/static/images/greetings.gif" align="center" style="width: 100%" />
-</div>  
-  
 
-### <div align="center">Hi 👋, I'm Lee Ter Qin, A passionate Computer Sciences Student from Malaysia 👨‍💻 Studying at University Sains Malaysia (USM) since 2021 🚀</div>  
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:0A66C2&height=160&section=header&text=Welcome&fontSize=42&fontColor=ffffff&fontAlignY=38" width="100%" alt="Welcome banner" />
 
-<img align="right" alt="coding" width="400" src="https://media.giphy.com/media/xUA7bdpLxQhsSQdyog/giphy.gif">
+# Hi 👋, I'm Lee Ter Qin (TQ)
 
+**Software Engineer · Full-Stack & Applied AI**
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=jake1ee&label=Profile%20views&color=0e75b6&style=flat" alt="jake1ee" /> </p>
+📍 Malaysia · Open to remote
 
-<p align="left"> <a href="https://twitter.com/jake1ee_02" target="blank"><img src="https://img.shields.io/twitter/follow/jake1ee_02?logo=twitter&style=for-the-badge" alt="jake1ee_02" /></a> </p>
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=wix&logoColor=white)](https://leeterqin.wixsite.com/portfolio)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:leecyeye728@gmail.com)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/jake1ee_02)
+<!-- Add your LinkedIn, then remove this comment wrapper.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/YOUR-HANDLE/)
+-->
 
-
-- 🔭 I’m currently studying at University Sains Malaysia taking the Bachelor of Computer Science (Major: Intelligent Computing with Feild Elective Media & Visual Computing)  
-  
-
-- 🌱 I’m currently learning MySQL, Application Software Development and Web Development  
-  
-
-- 📫 How to reach me <a href="mailto:leecyeye728@gmail.com"  target="_blank">Mail to Ter Qin </a>
-  
-
-- 📄 Know about my experiences <a href ="https://drive.google.com/file/d/1pwRY3Cqd-8cGbTMyMgiFmDewhDe3WPlt/view?usp=share_link" target= "_blank">Resume</a>
-
-- ⚡ Fun fact **I like playing sport such as Basketball**
-<br/>  
-
-
-## My Skill Set  
-<table><tr><td valign="top" width="33%">
-
-
-
-### Frontend  
-<div align="center">  
-<a href="https://www.w3schools.com/css/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/css3-original-wordmark.svg" alt="CSS3" height="50" /></a>  
-<a href="https://en.wikipedia.org/wiki/HTML5" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/html5-original-wordmark.svg" alt="HTML5" height="50" /></a>  
-<a href="https://flutter.dev/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/flutterio-icon.svg" alt="Flutter" height="50" /></a>  
 </div>
 
-</td><td valign="top" width="33%">
+---
 
+## About Me
 
+<img align="right" width="360" src="https://media.giphy.com/media/xUA7bdpLxQhsSQdyog/giphy.gif" alt="Coding" />
 
-### Backend  
-<div align="center">  
-<a href="https://www.cplusplus.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/cplusplus-original.svg" alt="C++" height="50" /></a>  
-<a href="https://www.python.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/python-original.svg" alt="Python" height="50" /></a>  
-<a href="https://www.java.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/java-original-wordmark.svg" alt="Java" height="50" /></a>  
-<a href="https://dart.dev/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/dartlang-icon.svg" alt="Dart" height="50" /></a>  
-<a href="https://www.javascript.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/javascript-original.svg" alt="JavaScript" height="50" /></a>  
-<a href="https://www.mysql.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/mysql-original-wordmark.svg" alt="MySQL" height="50" /></a>  
-</div>
+I'm an engineer who enjoys taking an idea from data model to API to the screen people use.
 
-</td><td valign="top" width="33%">
+- 🧠 **Focus:** applied AI, backend systems, web and mobile
+- 🔍 **Strength:** turning unclear problems into testable, working software
+- 📚 **Learning style:** picking up new tools by building with them
+- 🎓 **Education:** B.Sc. Computer Science, Universiti Sains Malaysia
+- 🏀 **Off the keyboard:** I enjoy playing basketball
 
+<br clear="right" />
 
+## Core Strengths
 
-### DevOps  
-<div align="center">  
-<a href="https://github.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/git-scm-icon.svg" alt="Git" height="50" /></a>  
-</div>
+| Area | Skills |
+|---|---|
+| 🤖 **Applied AI** | Agents and tool calling, retrieval-augmented generation, LLM evaluation, recommendation systems, computer vision |
+| ⚙️ **Backend** | REST API design, data modelling, authentication, background jobs, caching |
+| 📱 **Web & Mobile** | Responsive web apps, cross-platform mobile apps, real-time features |
+| ☁️ **Cloud & Quality** | Containers, cloud services, unit, integration and performance testing, documentation |
 
-</td></tr></table>  
+## How I Engineer
 
-<br/>  
+- **Measure before claiming.** Evaluation decides whether something is good.
+- **Design for failure.** Timeouts, retries and errors that surface instead of disappearing.
+- **State the trade-off.** Every design choice costs something, and I write down what.
+- **Keep it maintainable.** Clear structure and documentation for whoever comes next.
 
+## Technical Skills
 
-## Connect with me  
+**Languages**<br/>
+![Python](https://img.shields.io/badge/Python-05122A?style=flat&logo=python)
+![TypeScript](https://img.shields.io/badge/TypeScript-05122A?style=flat&logo=typescript)
+![Dart](https://img.shields.io/badge/Dart-05122A?style=flat&logo=dart&logoColor=0175C2)
+![C#](https://img.shields.io/badge/C%23-05122A?style=flat&logo=dotnet)
+![C++](https://img.shields.io/badge/C%2B%2B-05122A?style=flat&logo=cplusplus&logoColor=00599C)
+![Java](https://img.shields.io/badge/Java-05122A?style=flat&logo=openjdk)
+
+**Applied AI**<br/>
+![LangGraph](https://img.shields.io/badge/LangGraph-05122A?style=flat&logo=langchain)
+![MCP](https://img.shields.io/badge/MCP-05122A?style=flat&logo=modelcontextprotocol)
+![RAG](https://img.shields.io/badge/RAG%20%2F%20pgvector-05122A?style=flat&logo=postgresql)
+![Amazon Personalize](https://img.shields.io/badge/Amazon%20Personalize-05122A?style=flat)
+![LiteLLM](https://img.shields.io/badge/LiteLLM-05122A?style=flat)
+
+**Backend & Data**<br/>
+![FastAPI](https://img.shields.io/badge/FastAPI-05122A?style=flat&logo=fastapi)
+![.NET](https://img.shields.io/badge/.NET%20Core-05122A?style=flat&logo=dotnet)
+![Express](https://img.shields.io/badge/Express-05122A?style=flat&logo=express)
+![Postgres](https://img.shields.io/badge/PostgreSQL-05122A?style=flat&logo=postgresql)
+![Redis](https://img.shields.io/badge/Redis-05122A?style=flat&logo=redis)
+![Kafka](https://img.shields.io/badge/Kafka-05122A?style=flat&logo=apachekafka)
+![Supabase](https://img.shields.io/badge/Supabase-05122A?style=flat&logo=supabase)
+![Firebase](https://img.shields.io/badge/Firebase-05122A?style=flat&logo=firebase)
+
+**Web & Mobile**<br/>
+![React](https://img.shields.io/badge/React-05122A?style=flat&logo=react)
+![Next.js](https://img.shields.io/badge/Next.js-05122A?style=flat&logo=nextdotjs)
+![React Native](https://img.shields.io/badge/React%20Native-05122A?style=flat&logo=react)
+![Flutter](https://img.shields.io/badge/Flutter-05122A?style=flat&logo=flutter&logoColor=02569B)
+
+**Cloud & Delivery**<br/>
+![AWS](https://img.shields.io/badge/AWS-05122A?style=flat)
+![Google Cloud](https://img.shields.io/badge/Google%20Cloud-05122A?style=flat&logo=googlecloud)
+![Docker](https://img.shields.io/badge/Docker-05122A?style=flat&logo=docker)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-05122A?style=flat&logo=kubernetes)
+
+---
+
 <div align="center">
-<a href="https://github.com/jake1ee" target="_blank">
-<img src=https://img.shields.io/badge/github-%2324292e.svg?&style=for-the-badge&logo=github&logoColor=white alt=github style="margin-bottom: 5px;" />
-</a>
-<a href="https://twitter.com/jake1ee.02" target="_blank">
-<img src=https://img.shields.io/badge/twitter-%2300acee.svg?&style=for-the-badge&logo=twitter&logoColor=white alt=twitter style="margin-bottom: 5px;" />
-</a>
-<a href="https://linkedin.com/in/Lee Ter Qin" target="_blank">
-<img src=https://img.shields.io/badge/linkedin-%231E77B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white alt=linkedin style="margin-bottom: 5px;" />
-</a>
-<a href="https://www.facebook.com/Lee Ter Qin" target="_blank">
-<img src=https://img.shields.io/badge/facebook-%232E87FB.svg?&style=for-the-badge&logo=facebook&logoColor=white alt=facebook style="margin-bottom: 5px;" />
-</a>
-<a href="https://instagram.com/leetq.2002" target="_blank">
-<img src=https://img.shields.io/badge/instagram-%23000000.svg?&style=for-the-badge&logo=instagram&logoColor=white alt=instagram style="margin-bottom: 5px;" />
-</a>  
-</div>  
 
-<br/>  
+**Always happy to talk about applied AI, backend design and mobile development.**
 
-## Github Stats  
-<br/>  
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=jake1ee&show_icons=true&locale=en&layout=compact" alt="jake1ee" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=jake1ee&show_icons=true&locale=en" alt="jake1ee" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=jake1ee&" alt="jake1ee" /></p>
+</div>
