@@ -8,7 +8,7 @@
 
 📍 Malaysia · Open to remote
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=wix&logoColor=white)](https://leeterqin.wixsite.com/portfolio)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=wix&logoColor=white)](**https://terqin-portfolio.netlify.app/**)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:leecyeye728@gmail.com)
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/jake1ee_02)
 <!-- Add your LinkedIn, then remove this comment wrapper.
